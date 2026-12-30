@@ -85,6 +85,8 @@ Set `TRIBUNL_API_KEY` in the environment, or pass `api_key=` to `tribunl_tools()
 - This is an independent Tribunl adapter. It is **not affiliated with, sponsored by, or endorsed by OpenAI**.
 - No live-agent proof is claimed here: this README documents the published package's tools and guardrails and does not present an independent live end-to-end agent run as evidence.
 
+If Tribunl is useful to your agents, a [star](https://github.com/tribunl/tribunl-openai-agents) helps other developers find it.
+
 ## License
 
 MIT
